@@ -1,36 +1,37 @@
 <!-- hide -->
 
-# 🐍 Python Data Modeling at 4Geeks Academy
+# 🐍 Data Validation with Pydantic at 4Geeks Academy
 
-> By [@ehiber](https://github.com/ehiber) and [other contributors](https://github.com/4GeeksAcademy/python-data-modeling-exercises/graphs/contributors) at [4Geeks Academy](https://4geeks.com/)
+> By [@ehiber](https://github.com/ehiber) and [other contributors](https://github.com/4GeeksAcademy/python-pydantic-exercises/graphs/contributors) at [4Geeks Academy](https://4geeks.com/)
 
-_Estas instrucciones también están disponibles en [Español](https://github.com/4GeeksAcademy/python-data-modeling-exercises/blob/main/README.es.md) :es:_
+_Estas instrucciones también están disponibles en [Español](https://github.com/4GeeksAcademy/python-pydantic-exercises/blob/main/README.es.md) :es:_
 
 <!-- endhide -->
 
-### 12 auto-graded Python exercises
+### 9 auto-graded Python exercises
 
-Turn a description into classes, use dataclasses instead of loose dictionaries, and add type hints to your code.
+Turn the answers of a language model into data that you can trust. You don't need a key: the answers are already in the exercises.
 
 ## What will you practice?
 
 | Exercises | What you practice |
 | --------- | ----------------- |
-| `001-005` | Classes: attributes, methods, state and composition |
-| `006-008` | Dataclasses, and a list of objects inside another object |
-| `009` | Combine everything in a shopping cart |
-| `010-011` | Type hints |
-| `012` | From a description to your own classes |
+| `001-002` | Describe the data, and know which field failed |
+| `003-004` | Fixed values and limits |
+| `005-006` | Data inside data, and data that may not be there |
+| `007` | Your own rules |
+| `008` | JSON wrapped in text |
+| `009` | Ask again, with a limit |
 
-- **Difficulty:** beginner
-- **Duration:** about 5 and a half hours
-- **Before you start:** you need functions, lists and dictionaries, and a first look at classes.
+- **Difficulty:** intermediate
+- **Duration:** about 3 hours
+- **Before you start:** you need classes, dictionaries, type hints, `try/except`, and to know what a language model answers.
 
 <!-- hide -->
 
 ## One-click installation (recommended)
 
-Open in [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-data-modeling-exercises).
+Open in [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-pydantic-exercises).
 
 > Once VS Code is open, LearnPack should start automatically. If it doesn't, run `learnpack start` in the terminal.
 
@@ -42,14 +43,14 @@ Open in [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-data-mode
 
 ```bash
 npm i @learnpack/learnpack -g && learnpack plugins:install @learnpack/python
-pip3 install pytest==9.2.0 pytest-testdox==3.1.0 mock
+pip3 install pytest==9.2.0 pytest-testdox==3.1.0 pydantic==2.14.4 mock
 ```
 
 3. Clone this repository and start the exercises:
 
 ```bash
-git clone https://github.com/4GeeksAcademy/python-data-modeling-exercises.git
-cd python-data-modeling-exercises
+git clone https://github.com/4GeeksAcademy/python-pydantic-exercises.git
+cd python-pydantic-exercises
 learnpack start
 ```
 
@@ -60,15 +61,16 @@ learnpack start
 Each exercise folder contains:
 
 1. `README.md` / `README.es.md`: the instructions (English / Spanish).
-2. `app.py`: the starter file where you write your solution.
+2. `app.py`: the starter code. You write your solution here.
 3. `test.py`: the automatic grading tests. You don't need to open it, but you can read it if you are stuck.
 
 Click **Run** to execute your `app.py` and **Test** to grade it.
 
 ## Keep practicing
 
-- [Master Python: Classes, OOP and Generators](https://github.com/4GeeksAcademy/master-python-classes-exercises/blob/main/README.md): more exercises.
+- [Python Testing](https://github.com/4GeeksAcademy/python-testing-exercises/blob/main/README.md): to review how to test code that uses a service.
+- [Python Debugging](https://github.com/4GeeksAcademy/python-debugging-exercises/blob/main/README.md): to review tracebacks and exceptions.
 
 ## Contributors
 
-Some exercises come from [master-python-classes-exercises](https://github.com/4GeeksAcademy/master-python-classes-exercises), and the [changelog](https://github.com/4GeeksAcademy/python-data-modeling-exercises/blob/main/CHANGELOG.md) lists them. Thanks to [Alejandro Sánchez (alesanchezr)](https://github.com/alesanchezr), [Paolo (plucodev)](https://github.com/plucodev), [Marco Gómez (marcogonzalo)](https://github.com/marcogonzalo) and [every contributor](https://github.com/4GeeksAcademy/python-data-modeling-exercises/graphs/contributors). Found a typo or a bug? [Open an issue](https://github.com/4GeeksAcademy/python-data-modeling-exercises/issues/new).
+Thanks to [every contributor](https://github.com/4GeeksAcademy/python-pydantic-exercises/graphs/contributors). Found a typo or a bug? [Open an issue](https://github.com/4GeeksAcademy/python-pydantic-exercises/issues/new).

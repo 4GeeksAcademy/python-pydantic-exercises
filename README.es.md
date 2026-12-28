@@ -1,36 +1,37 @@
 <!-- hide -->
 
-# 🐍 Modelado de datos en Python en 4Geeks Academy
+# 🐍 Validación de datos con Pydantic en 4Geeks Academy
 
-> Por [@ehiber](https://github.com/ehiber) y [otros colaboradores](https://github.com/4GeeksAcademy/python-data-modeling-exercises/graphs/contributors) de [4Geeks Academy](https://4geeks.com/)
+> Por [@ehiber](https://github.com/ehiber) y [otros colaboradores](https://github.com/4GeeksAcademy/python-pydantic-exercises/graphs/contributors) de [4Geeks Academy](https://4geeks.com/)
 
-_These instructions are also available in [English](https://github.com/4GeeksAcademy/python-data-modeling-exercises/blob/main/README.md) :us:_
+_These instructions are also available in [English](https://github.com/4GeeksAcademy/python-pydantic-exercises/blob/main/README.md) :us:_
 
 <!-- endhide -->
 
-### 12 ejercicios autocorregidos de Python
+### 9 ejercicios autocorregidos de Python
 
-Convierte una descripción en clases, usa dataclasses en lugar de diccionarios sueltos y añade type hints a tu código.
+Convierte las respuestas de un modelo de lenguaje en datos fiables. No necesitas clave: las respuestas ya están en los ejercicios.
 
 ## ¿Qué vas a practicar?
 
 | Ejercicios | Qué practicas |
 | ---------- | ------------- |
-| `001-005` | Clases: atributos, métodos, estado y composición |
-| `006-008` | Dataclasses, y una lista de objetos dentro de otro objeto |
-| `009` | Combinar todo en un carrito de compras |
-| `010-011` | Type hints |
-| `012` | De una descripción a tus propias clases |
+| `001-002` | Describir los datos y saber qué campo ha fallado |
+| `003-004` | Valores fijos y límites |
+| `005-006` | Datos dentro de datos y datos que pueden no estar |
+| `007` | Reglas propias |
+| `008` | JSON envuelto en texto |
+| `009` | Preguntar otra vez, con un tope |
 
-- **Dificultad:** principiante
-- **Duración:** unas 5 horas y media
-- **Antes de empezar:** necesitas funciones, listas y diccionarios, y un primer contacto con las clases.
+- **Dificultad:** intermedia
+- **Duración:** unas 3 horas
+- **Antes de empezar:** necesitas clases, diccionarios, type hints, `try/except` y saber qué responde un modelo de lenguaje.
 
 <!-- hide -->
 
 ## Instalación en un clic (recomendado)
 
-Abre en [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-data-modeling-exercises).
+Abre en [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-pydantic-exercises).
 
 > Cuando VS Code esté abierto, LearnPack debería iniciar automáticamente. Si no ocurre, ejecuta `learnpack start` en la terminal.
 
@@ -42,14 +43,14 @@ Abre en [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-data-mode
 
 ```bash
 npm i @learnpack/learnpack -g && learnpack plugins:install @learnpack/python
-pip3 install pytest==9.2.0 pytest-testdox==3.1.0 mock
+pip3 install pytest==9.2.0 pytest-testdox==3.1.0 pydantic==2.14.4 mock
 ```
 
 3. Clona este repositorio e inicia los ejercicios:
 
 ```bash
-git clone https://github.com/4GeeksAcademy/python-data-modeling-exercises.git
-cd python-data-modeling-exercises
+git clone https://github.com/4GeeksAcademy/python-pydantic-exercises.git
+cd python-pydantic-exercises
 learnpack start
 ```
 
@@ -60,15 +61,16 @@ learnpack start
 Cada carpeta de ejercicio contiene:
 
 1. `README.md` / `README.es.md`: las instrucciones (inglés / español).
-2. `app.py`: el archivo inicial donde escribes tu solución.
+2. `app.py`: el código inicial. Escribes tu solución aquí.
 3. `test.py`: los tests de evaluación automática. No necesitas abrirlo, pero puedes leerlo si te atascas.
 
 Haz clic en **Run** para ejecutar tu `app.py` y en **Test** para evaluarlo.
 
 ## Sigue practicando
 
-- [Master Python: Clases, POO y generadores](https://github.com/4GeeksAcademy/master-python-classes-exercises/blob/main/README.es.md): más ejercicios.
+- [Testing en Python](https://github.com/4GeeksAcademy/python-testing-exercises/blob/main/README.es.md): para repasar cómo probar código que usa un servicio.
+- [Depuración en Python](https://github.com/4GeeksAcademy/python-debugging-exercises/blob/main/README.es.md): para repasar los tracebacks y las excepciones.
 
 ## Colaboradores
 
-Algunos ejercicios vienen de [master-python-classes-exercises](https://github.com/4GeeksAcademy/master-python-classes-exercises), y el [changelog](https://github.com/4GeeksAcademy/python-data-modeling-exercises/blob/main/CHANGELOG.md) los indica. Gracias a [Alejandro Sánchez (alesanchezr)](https://github.com/alesanchezr), [Paolo (plucodev)](https://github.com/plucodev), [Marco Gómez (marcogonzalo)](https://github.com/marcogonzalo) y [todos los colaboradores](https://github.com/4GeeksAcademy/python-data-modeling-exercises/graphs/contributors). ¿Encontraste un error? [Abre un issue](https://github.com/4GeeksAcademy/python-data-modeling-exercises/issues/new).
+Gracias a [todos los colaboradores](https://github.com/4GeeksAcademy/python-pydantic-exercises/graphs/contributors). ¿Encontraste un error? [Abre un issue](https://github.com/4GeeksAcademy/python-pydantic-exercises/issues/new).
