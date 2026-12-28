@@ -23,6 +23,6 @@ En este LearnPack vas a escribir clases que representan cosas reales, como una m
 
 > **Ejercicios `007`, `010` y `011`:** el programa inicial ya imprime el resultado correcto. Los tests también comprueban tu dataclass o tus type hints.
 
-Escribe tú el código, sin IA. Solo necesitas lo que ya aprendiste: funciones, listas, diccionarios, clases, dataclasses y type hints.
+Escribe tú el código. Puedes usar la IA para hacer consultas y para avanzar cuando te atasques, pero no le pidas que escriba el código por ti. Solo necesitas lo que ya aprendiste: funciones, listas, diccionarios, clases, dataclasses y type hints.
 
 Haz clic en **Next →** en la esquina superior derecha cuando quieras empezar.

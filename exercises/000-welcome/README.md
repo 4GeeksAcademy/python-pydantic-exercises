@@ -23,6 +23,6 @@ In this LearnPack you will write classes that represent real things, such as a p
 
 > **Exercises `007`, `010` and `011`:** the starter program already prints the right result. The tests also check your dataclass or your type hints.
 
-Write the code yourself, without AI. You only need what you have already learned: functions, lists, dictionaries, classes, dataclasses and type hints.
+Write the code yourself. You can use AI to ask questions and to move forward when you get stuck, but don't ask it to write the code for you. You only need what you have already learned: functions, lists, dictionaries, classes, dataclasses and type hints.
 
 Click **Next →** in the top right corner when you are ready.
